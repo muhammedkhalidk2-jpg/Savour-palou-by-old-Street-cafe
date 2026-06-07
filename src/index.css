@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-sans: "Poppins", "Inter", sans-serif;
+  
+  /* Brand Sophisticated Restaurant Color Palette */
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #2A2A2A;
+  --color-charcoal-dark: #0D0D0D;
+  --color-gold: #D4A017;
+  --color-gold-light: #E8C353;
+  --color-gold-dark: #A97E0C;
+  --color-cream: #F8F5F0;
+  --color-cream-light: #FDFDFB;
+  --color-cream-dark: #ECE7DF;
+  --color-brown: #5C3A21;
+  --color-brown-light: #7D5333;
+  --color-accent-red: #C0392B;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom gorgeous thin gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-charcoal-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-light);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 160, 23, 0.15);
+}
+
+.glass-nav {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-light {
+  background: rgba(248, 245, 240, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(92, 58, 33, 0.1);
+}
+
+/* Editorial letter-spacing details */
+.tracking-ultra-wide {
+  letter-spacing: 0.25em;
+}
+
+.tracking-wide-editorial {
+  letter-spacing: 0.15em;
+}
+
+/* Elegant card shadows for high-society feel */
+.editorial-shadow {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+}
+
+.editorial-shadow-deep {
+  box-shadow: 0 30px 60px rgba(26, 26, 26, 0.12);
+}
+
+/* Highlight italics styling */
+.serif-italics {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+}
+
